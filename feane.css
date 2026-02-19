@@ -1,0 +1,718 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Open Sans", sans-serif;
+
+  }
+
+  body {
+      background: #0f0f0f;
+      color: #fff;
+      background-color: #ffffff;
+
+
+  }
+
+  .hero-wrapper {
+      min-height: 100vh;
+      background: url("./images/burger.jpg");
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+  }
+
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 80px;
+  }
+
+  .logo {
+      font-family: 'Dancing Script', cursive;
+      font-size: 30px;
+      color: #fff;
+      font-weight: bold;
+  }
+
+  nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin-left: 100px;
+  }
+
+  nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+      transition: color 0.3s;
+
+  }
+
+  nav ul li a.active,
+  nav ul li a:hover {
+      color: #f9b233;
+  }
+
+  .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+  }
+
+  .order-btn {
+      background: #f9b233;
+      color: white;
+      padding: 10px 22px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+  }
+
+  .user {
+      font-size: 20px;
+  }
+
+  .cart {
+      font-size: 20px;
+  }
+
+  .search {
+      font-size: 20px;
+  }
+
+  .user:hover {
+      transition: color 0.3s;
+      color: orange;
+  }
+
+  .cart:hover {
+      transition: color 0.3s;
+      color: orange;
+  }
+
+  .search:hover {
+      transition: color 0.3s;
+      color: orange;
+  }
+
+  .order-btn:hover {
+      background-color: rgb(214, 141, 6);
+  }
+
+  .hero {
+      display: flex;
+      align-items: center;
+      padding: 0 80px;
+      margin-top: 50px;
+  }
+
+  .hero-content {
+      max-width: 50%;
+      animation: move 2s ease infinite 2s;
+  }
+
+  @keyframes move {
+      0% {
+          transform: translate(400px);
+          opacity: 0.5;
+      }
+
+      100% {
+
+          transform: translate(-50px);
+          opacity: 1;
+
+      }
+
+  }
+
+
+
+  .hero-content h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 60px;
+      margin-bottom: 20px;
+      margin-top: 50px;
+  }
+
+  .hero-content p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+      color: white;
+  }
+
+  .cta {
+      display: inline-block;
+      background: #f9b233;
+      color: white;
+      padding: 10px 22px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+
+  }
+
+
+  .cta:hover {
+      background-color: rgb(214, 141, 6);
+
+  }
+
+
+  .offers {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 100px;
+      margin-bottom: 100px;
+
+  }
+
+  .offer-card {
+      background: #1f2732;
+      color: #ffffff;
+      width: 600px;
+      height: 250px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      padding: 25px;
+      box-sizing: border-box;
+  }
+
+  .offer-image {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 6px solid #f9b233;
+      overflow: hidden;
+
+
+  }
+
+
+
+
+  .offer-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+  }
+
+  .offer-image img:hover {
+      transform: scale(1.15) rotate(2deg);
+
+  }
+
+  .offer-content {
+      margin-left: 25px;
+  }
+
+  .offer-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 22px;
+      margin-bottom: 10px;
+  }
+
+  .offer-discount {
+      font-family: 'Dancing Script', cursive;
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 15px;
+  }
+
+  .offer-discount span {
+      font-family: 'Dancing Script', cursive;
+      font-size: 25px;
+      font-weight: normal;
+      margin-left: 5px;
+  }
+
+  .arder-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f9b233;
+      color: #ffffff;
+      padding: 15px 26px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+  }
+
+  .arder-btn:hover {
+      background: #c07f07;
+  }
+
+  .our-menu {
+      color: #0f0f0f;
+      font-weight: bold;
+      font-size: 50px;
+      text-align: center;
+      font-family: 'Dancing Script', cursive;
+      margin-bottom: 20px;
+  }
+
+  .filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+  }
+
+  .filters button {
+      padding: 8px 18px;
+      border-radius: 20px;
+      border: none;
+      background: #f1f1f1;
+      font-weight: 400;
+      font-size: 18px;
+  }
+
+  .filters button.active {
+      background: #1f2933;
+      color: #fff;
+  }
+
+  .menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 70px;
+      justify-content: center;
+  }
+
+  .card {
+      width: 350px;
+      background: #f7f7f7;
+      border-radius: 20px;
+      overflow: hidden;
+  }
+
+  .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      padding: 20px;
+      transition: transform 0.4s ease;
+
+  }
+
+  .card img:hover {
+      transform: scale(1.15) rotate(2deg);
+
+  }
+
+  .card-content {
+      background: #1f2933;
+      color: #fff;
+      padding: 20px;
+
+
+  }
+
+  .card-content h3 {
+      margin: 0 0 10px;
+
+  }
+
+  .card-content p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: white;
+  }
+
+  .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 20px;
+  }
+
+  .price {
+      font-weight: bold;
+      font-size: 20px;
+  }
+
+  .carte {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fbbf24;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+
+  }
+
+  .carte:hover {
+      background: #c07f07;
+  }
+
+  .view {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 40px;
+      margin-bottom: 40px;
+  }
+
+  .view-more {
+
+
+      padding: 10px 22px;
+      border-radius: 40px;
+      border: none;
+      background: #fbbf24;
+      font-weight: 400;
+      font-size: 18px;
+      color: white;
+      width: 15%;
+
+  }
+
+  .view-more:hover {
+      background: #c07f07;
+
+  }
+
+  .hero1 {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 120px;
+      gap: 50px;
+      background: #0f0f0f;
+      margin-bottom: 50px;
+  }
+
+
+  .hero1-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .hero1-image img {
+      max-width: 80%;
+      height: auto;
+  }
+
+
+  .hero1-content {
+      max-width: 520px;
+  }
+
+
+  .hero1-content h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 45px;
+      margin-bottom: 20px;
+      font-weight: bold;
+  }
+
+  .hero1-content p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: white;
+      margin-bottom: 32px;
+  }
+
+
+  .hero1-content .btn1 {
+      display: inline-block;
+      background: #ffb703;
+      color: white;
+      padding: 14px 36px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .hero1-content .btn1:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(252, 182, 7, 0.3);
+  }
+
+  .contact-container {
+      display: flex;
+      gap: 80px;
+      max-width: 1200px;
+      height: 550px;
+      margin-top: 50px;
+      margin-left: 150px;
+      background: white;
+      margin-bottom: 50px;
+
+  }
+
+  .form-box {
+      width: 40%;
+  }
+
+  .form-box h2 {
+      margin-bottom: 20px;
+      margin-top: 30px;
+      margin-left: 20px;
+      font-size: 40px;
+      color: black;
+      font-family: 'Dancing Script', cursive;
+
+  }
+
+  .form-box input,
+  .form-box textarea {
+      width: 100%;
+      padding: 16px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      font-size: 16px;
+      margin-left: 30px;
+  }
+
+  .form-box textarea {
+      height: 120px;
+  }
+
+
+  .form-box button {
+      background: orange;
+      color: #fff;
+      border: none;
+      font-size: 16px;
+      margin-left: 30px;
+      padding: 12px 24px;
+      border-radius: 40px;
+      width: 30%;
+
+  }
+
+  .form-box button:hover {
+      background-color: rgb(209, 139, 8);
+      color: white;
+  }
+
+  .map-box {
+      width: 50%;
+      height: 450px;
+      margin-top: 50px;
+
+  }
+
+  .map-box iframe {
+      width: 100%;
+      height: 100%;
+
+  }
+
+  .testimonials {
+      padding: 80px 40px;
+      text-align: center;
+  }
+
+  .testimonials h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 40px;
+      margin-bottom: 60px;
+      color: black;
+  }
+
+  .testimonial-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 50px;
+  }
+
+  .testimonial-card {
+      background: #1f2933;
+      color: #ffffff;
+      padding: 30px;
+      width: 550px;
+      height: 200px;
+      border-radius: 6px;
+      text-align: left;
+
+  }
+
+  .testimonial-card p {
+      font-size: 18px;
+      line-height: 1.4;
+      margin-bottom: 25px;
+      color: white;
+
+  }
+
+  .author {
+      font-weight: bold;
+      font-size: 16px;
+  }
+
+
+  .role {
+      font-size: 14px;
+      margin-top: 10px;
+  }
+
+  .avatar-wrapper {
+      display: flex;
+      justify-content: left;
+      gap: 420px;
+      margin-left: 160px;
+  }
+
+  .avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 6px solid #fbbf24;
+      object-fit: cover;
+
+
+  }
+
+  .navigation {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 40px;
+  }
+
+  .nav-btn2 {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #fbbf24;
+      border: none;
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: bold;
+      color: #111827;
+  }
+
+  .nav-btn2:hover {
+      background: #f59e0b;
+  }
+
+  .left {
+      color: white;
+      font-size: 25px;
+  }
+
+  .right {
+      color: white;
+      font-size: 25px;
+  }
+
+  .footer {
+      background: #1f2933;
+      color: #ffffff;
+      padding: 80px 40px 40px;
+  }
+
+  .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+  }
+
+  .footer-box {
+      width: 30%;
+  }
+
+  .footer h3 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 40px;
+      margin-bottom: 25px;
+  }
+
+  .footer ul {
+      list-style: none;
+      /* padding: 0; */
+  }
+
+  .footer li {
+      margin-bottom: 12px;
+      font-size: 20px;
+  }
+
+  .footer i {
+      margin-right: 10px;
+      font-size: 18px;
+  }
+
+  .footer p {
+      font-size: 18px;
+      line-height: 1.4;
+      max-width: 350px;
+      margin: auto;
+      color: white;
+  }
+
+  .social-icons {
+      margin-top: 25px;
+  }
+
+  .social-icons a {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #1f2933;
+      font-size: 20px;
+
+
+  }
+
+  .social-icons a:hover {
+      background: #fbbf24;
+  }
+
+  .footer-bottom {
+      margin-left: 550px;
+      justify-content: center;
+      margin-top: 60px;
+      text-align: center;
+      font-size: 14px;
+  }
+
+  .footer-bottom p {
+      margin: 6px 0;
+  }
+
+  .facebook {
+      margin-left: 10px;
+  }
+
+  .twitter {
+      margin-left: 10px;
+  }
+
+  .linkedin {
+      margin-left: 10px;
+  }
+
+  .instagram {
+      margin-left: 10px;
+  }
+
+  .pinterest {
+      margin-left: 10px;
+  }
